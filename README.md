@@ -59,3 +59,4 @@ High-level manual checks without internal details:
 - Mobile app is Expo/React Native for capture/UX; no business logic.
 - Strict uniqueness and validations enforced via DB + services.
 # prestamista
+# prestamista
