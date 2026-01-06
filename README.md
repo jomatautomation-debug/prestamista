@@ -58,3 +58,4 @@ High-level manual checks without internal details:
 - All business logic and validations live in backend.
 - Mobile app is Expo/React Native for capture/UX; no business logic.
 - Strict uniqueness and validations enforced via DB + services.
+# prestamista
